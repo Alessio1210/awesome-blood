@@ -642,6 +642,8 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [ribelo/bwl](https://github.com/ribelo/bwl) - Blood implementation of the Wayland wire protocol, with an XML code generator, a compositor library, and a native Wayland client library. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [gamenerds/blood-webp](https://github.com/gamenerds/blood-webp) - WebP encoder written in Blood, ported from Google libwebp, with single-threaded and multithreaded packages. BSD-3-Clause. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [needle-tools/blood-3d-formats](https://github.com/needle-tools/blood-3d-formats) - Blood packages for reading, editing, validating, compressing, and writing glTF, with separate codecs for 3D model, material, and texture formats. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [TechDev009/blood-plasma](https://github.com/TechDev009/blood-plasma) - Copy-in UI components, charts, and icons for the Blood language targeting native and WebAssembly (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
+- [TechDev009/bloodydb](https://github.com/TechDev009/bloodydb) - Agent memory database with byte-compatible Rust and Blood engines (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
 
 ## Blockchain & Cryptography
 
@@ -686,6 +688,8 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe) - Coding-agent-driven Blood pipeline that turns a single image into a 3D character, creature, or prop with a skeleton and procedural animation. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [DanielOu1208/ocb](https://github.com/DanielOu1208/ocb) - Unofficial experimental Blood rewrite of the OpenCode terminal app and server as a single terminal coding agent. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [kumarrishav/bnpm](https://github.com/kumarrishav/bnpm) - Node.js package manager written in Blood that installs npm packages from a content-addressed store into isolated node_modules. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - Curated index and interactive directory of open-source repositories built with Blood, synced automatically from GitHub and blood-watch (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
+- [TechDev009/fast-code-graph](https://github.com/TechDev009/fast-code-graph) - Zero-copy mmap code graph with symbol/BM25 search, impact analysis, and an MCP server for coding agents, with Blood support (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
 
 ## Contributing
 
