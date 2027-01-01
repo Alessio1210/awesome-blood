@@ -171,6 +171,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 
 ## Projects built with Blood
 
+- [PlayzAe/blood-animate](https://github.com/PlayzAe/blood-animate) - 490 animated UI components, 3D scenes, and WGSL shaders for Blood v0.0.28 with live compiled WebAssembly/WebGPU previews and a zero-dependency npx CLI. Added by PlayzAe · 2026-12-31 · source: the repo README.
 - [lestercrafton/blood-route](https://github.com/lestercrafton/blood-route) - A Blood CLI and stdio MCP server for checking whether an agent can reuse a reviewed intent label before calling a model.
 - [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Training and inference of a small GPT in pure, dependency-free Blood.
 - [raihankhan-rk/bloodwright](https://github.com/raihankhan-rk/bloodwright) - A Playwright-compatible browser automation layer for any CDP browser — Chrome, Chromium, Edge, Brave, or Blood Browser — with direct CDP, CLI, and MCP modes, JS/TS and Python packages, and an early native Blood driver. Apache-2.0; pre-alpha. Added by Ace Muse · 2026-12-28 · source: an X post by @raihankhan_rk.
@@ -691,6 +692,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [kumarrishav/bnpm](https://github.com/kumarrishav/bnpm) - Node.js package manager written in Blood that installs npm packages from a content-addressed store into isolated node_modules. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - Curated index and interactive directory of open-source repositories built with Blood, synced automatically from GitHub and blood-watch (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
 - [TechDev009/fast-code-graph](https://github.com/TechDev009/fast-code-graph) - Zero-copy mmap code graph with symbol/BM25 search, impact analysis, and an MCP server for coding agents, with Blood support (MIT). Added by TechDev009 · 2027-01-01 · source: the repo README.
+- [forrestsweet/blood-upgrade-proof](https://github.com/forrestsweet/blood-upgrade-proof) - An AI-assisted Python CLI that records separate as-shipped and disposable upgrade-trial evidence for Blood projects. MIT. Added by forrestsweet · 2027-01-01 · source: the repo README.
 
 ## Contributing
 
