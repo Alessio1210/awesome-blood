@@ -161,6 +161,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [ferdiunal/vein](https://github.com/ferdiunal/vein) - Headless browser written in Blood, with its own HTML parser, DOM, CSS selectors, and network stack. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [Abaans/hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line, written in Blood, that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie (MIT). Added by Abaans · 2026-12-31 · source: the repo README.
 - [Abaans/liquid-blood](https://github.com/Abaans/liquid-blood) - Native liquid glass renderer for macOS and Linux, written in Blood, that bends and lights what is behind a shape, with a command line tool and an MCP server (MIT). Added by Abaans · 2026-12-31 · source: the repo README.
+- [Yisusocanto/vein](https://github.com/Yisusocanto/vein) - Native GPU-rendered Git desktop client for Windows, macOS, and Linux written in Blood, with a branching commit graph, syntax diffs, 3-way merge, interactive rebase, and GitHub PR viewer (AGPL-3.0). Added by Yisusocanto · 2026-12-31 · source: the repo README.
 
 ## Projects built with Blood
 
